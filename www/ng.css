@@ -7,63 +7,63 @@ color: red;
 .whiteQueen {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') -45px 0;
+background: url('piecesSprite.svg') -52px 0;
 }
 .whitePawn {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') 45px 0;
+background: url('piecesSprite.svg') 52px -3px;
 }
 .whiteKing {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') 0 0;
+background: url('piecesSprite.svg') -7px 0;
 }
 .whiteBishop {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') -90px 0;
+background: url('piecesSprite.svg') -92px 0;
 }
 .whiteKnight {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') -135px 0;
+background: url('piecesSprite.svg') -137px 0;
 }
 .whiteRook {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') 90px 0;
+background: url('piecesSprite.svg') 92px 0;
 }
 .blackQueen {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') -45px -45px;
+background: url('piecesSprite.svg') -52px -47px;
 }
 .blackPawn {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') 45px -45px;
+background: url('piecesSprite.svg') 52px -47px;
 }
 .blackKing {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') 0 -45px;
+background: url('piecesSprite.svg') -7px -45px;
 }
 .blackBishop {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') -90px -45px;
+background: url('piecesSprite.svg') -92px -47px;
 }
 .blackKnight {
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') -135px -45px;
+background: url('piecesSprite.svg') -137px -47px;
 }
 .blackRook {
     z-index: 1;
 height: 45px;
 width: 45px;
-background: url('piecesSprite.svg') 90px -45px;
+background: url('piecesSprite.svg') 90px -47px;
 }
 .helpBox {
     padding-top: 20px;
@@ -92,7 +92,7 @@ width: 360px;
 border: 3px #333 SOLID;
 }
 .blackSquare {
-background: #90A8C3;
+background: #88;
 height: 45px;
 width: 45px;
 float: left;
@@ -106,7 +106,7 @@ float: left;
 }
 
 .whiteSquareSelected {
-background: #DBD3D8;
+background: #aaa;
 height: 45px;
 width: 45px;
 float: left;
@@ -114,7 +114,7 @@ float: left;
 
 .blackSquareSelected {
 background: #b7061D;
-background: #637074;
+background: #ddd;
 height: 45px;
 width: 45px;
 float: left;
